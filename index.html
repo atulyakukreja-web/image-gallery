@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frame — Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span>▧</span> Frame</div>
+  <nav><a href="#gallery">Gallery</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+  <div class="count" id="imageCount">0 images</div>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <p class="eyebrow">TASK 7 · IMAGE GALLERY</p>
+    <h1>A collection of<br><i>visual moments.</i></h1>
+    <p>Explore a responsive image gallery with category filtering, image previews, keyboard navigation and a clean interactive interface.</p>
+    <a href="#gallery" class="primary">Explore Gallery ↓</a>
+  </div>
+  <div class="hero-mosaic">
+    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=85" alt="Mountain landscape">
+    <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=500&q=85" alt="Forest">
+    <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=500&q=85" alt="Nature">
+  </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <div class="section-head">
+    <div><p class="eyebrow">VISUAL ARCHIVE</p><h2>Browse the collection.</h2></div>
+  </div>
+  <div class="filters" id="categories">
+    <button class="filter active" data-category="All">All</button>
+    <button class="filter" data-category="Nature">Nature</button>
+    <button class="filter" data-category="Architecture">Architecture</button>
+    <button class="filter" data-category="Travel">Travel</button>
+    <button class="filter" data-category="People">People</button>
+  </div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+  <div class="empty" id="empty">No images found in this category.</div>
+</section>
+
+<section class="about" id="about">
+  <div><p class="eyebrow">PROJECT FEATURES</p><h2>View. Filter.<br>Discover.</h2></div>
+  <div><p>✓ Responsive image grid</p><p>✓ Category filtering</p><p>✓ Full-screen image preview</p><p>✓ Previous / Next navigation</p><p>✓ Keyboard arrow navigation</p><p>✓ Image counter and captions</p></div>
+</section>
+</main>
+
+<footer><div class="logo"><span>▧</span> Frame</div><p>Task 7 · HTML · CSS · JavaScript · 2026</p></footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="close" onclick="closeLightbox()">×</button>
+  <button class="nav prev" onclick="changeImage(-1)">‹</button>
+  <div class="viewer">
+    <img id="lightboxImage" src="" alt="">
+    <div class="caption"><b id="lightboxTitle"></b><span id="lightboxMeta"></span></div>
+  </div>
+  <button class="nav next" onclick="changeImage(1)">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
